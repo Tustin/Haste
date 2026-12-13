@@ -3,7 +3,7 @@
     "description": "HTTP library for my API library projects",
     "type": "library",
     "require": {
-        "guzzlehttp/guzzle": "^7.5",
+        "guzzlehttp/guzzle": "^7.5 || ^8.0",
         "php": "^8.0"
     },
     "require-dev": {
